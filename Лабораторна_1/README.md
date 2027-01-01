@@ -22,4 +22,3 @@
 
 ## Результати
 <img width="481" height="839" alt="Снимок экрана 2027-01-01 113456" src="https://github.com/user-attachments/assets/7b68c06b-16d1-4364-ac1a-76eaa55b8385" />
-
