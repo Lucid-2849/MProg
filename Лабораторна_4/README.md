@@ -24,11 +24,14 @@ python client.py
 
 ## Результати
 Запуск сервера:
+<img width="381" height="48" alt="Снимок экрана 2027-01-01 120049" src="https://github.com/user-attachments/assets/22d60e3e-7af4-4ac3-96fc-f03c732b220e" />
 
 Передавання файлу клієнтом:
+<img width="365" height="57" alt="Снимок экрана 2027-01-01 120155" src="https://github.com/user-attachments/assets/79a31a15-21dc-41da-a40a-a070bda069a5" />
 
 Повідомлення сервера про збереження файлу:
-
-Вміст файлу `received.txt`:
+<img width="432" height="80" alt="Снимок экрана 2027-01-01 120231" src="https://github.com/user-attachments/assets/c3fe5f29-85f9-460c-9936-3b13c5443243" />
 
 Порівняння файлів командою `fc.exe /b test.txt received.txt`:
+<img width="571" height="65" alt="Снимок экрана 2027-01-01 120339" src="https://github.com/user-attachments/assets/d87702fa-3227-4bb2-b63b-7af0366e2631" />
+
