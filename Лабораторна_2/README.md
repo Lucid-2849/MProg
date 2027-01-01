@@ -20,9 +20,11 @@ python app.py
 Запуск сервера:
 
 <img width="966" height="125" alt="Снимок экрана 2027-01-01 125446" src="https://github.com/user-attachments/assets/fabe13cb-61ef-4179-ad1a-619b75cc3a83" />
+
 Запит `/currency?today`:
 
 <img width="399" height="120" alt="Снимок экрана 2027-01-01 125530" src="https://github.com/user-attachments/assets/48a5f58e-671f-4868-b199-8ea4991f3093" />
+
 Запит `/currency?yesterday`:
 
 <img width="424" height="139" alt="Снимок экрана 2027-01-01 125558" src="https://github.com/user-attachments/assets/7b940091-4d6e-4e9f-9223-c26fbffe86b8" />
