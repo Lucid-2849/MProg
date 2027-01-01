@@ -35,30 +35,23 @@ python client.py
 
 **1. Запит без аутентифікації.** `GET /items` без логіна та пароля повертає `401 Unauthorized`.
 
-![401](images/postman_401.png)
+<img width="1096" height="401" alt="Снимок экрана 2027-01-01 123222" src="https://github.com/user-attachments/assets/fdb09e22-7e73-4589-8134-18bbb1c2f5d7" />
 
 **2. Отримання каталогу.** `GET /items` з Basic Auth повертає список товарів, статус `200 OK`.
 
-![GET](images/postman_get.png)
+<img width="1089" height="468" alt="Снимок экрана 2027-01-01 123359" src="https://github.com/user-attachments/assets/d04f3fd1-acf0-4fc1-af24-893da70cbc2a" />
 
 **3. Додавання товару.** `POST /items` створив товар `Marker` з id 5, статус `201 Created`.
 
-![POST](images/postman_post.png)
+<img width="1090" height="471" alt="Снимок экрана 2027-01-01 123500" src="https://github.com/user-attachments/assets/41e5dff4-c64a-497e-90ce-9d02b17f0983" />
 
 **4. Оновлення товару.** `PUT /items/4` замінив дані товару з id 4 (раніше доданого через клієнт), статус `200 OK`.
 
-![PUT](images/postman_put.png)
-
+<img width="1090" height="503" alt="Снимок экрана 2027-01-01 123633" src="https://github.com/user-attachments/assets/6d166cd2-c9a9-4aa9-8b94-809e7ec4bc08" />
 **5. Видалення товару.** `DELETE /items/4` видалив товар з id 4, статус `200 OK`.
 
-![DELETE](images/postman_delete.png)
+<img width="1087" height="419" alt="Снимок экрана 2027-01-01 123657" src="https://github.com/user-attachments/assets/ab7af949-6817-49de-8c8f-a3abc4ee0085" />
 
-### REST-клієнт
 
-**1. Отримання каталогу.** Після введення логіна та пароля клієнт отримав список із трьох товарів, статус `200`.
 
-![client GET](images/client_get.png)
 
-**2. Додавання товару.** Клієнт створив новий товар з id 4, статус `201`.
-
-![client POST](images/client_post.png)
